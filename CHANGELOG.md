@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 0.5.2 (12/16/2026)
+
+### Fixed
+
+- GraphQL `Decimal` inputs, such as `AmountInput.Value` and the refund range of return response rules (`MinAmountInListingCurrency`, `MaxAmountInListingCurrency`), are now sent as JSON strings, such as `"25.00"`, as the GraphQL `Decimal` type specifies. They were sent as JSON numbers. Property types are unchanged (`decimal`).
+
 ## 0.5.1 (12/11/2026)
 
 ### Security
