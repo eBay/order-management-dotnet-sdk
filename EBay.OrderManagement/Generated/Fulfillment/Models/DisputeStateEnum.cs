@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
-    /// <summary>The enumeration value in this field gives the current status of the payment dispute.</summary>
+    /// <summary>The enumeration value in this field gives the current status of the payment dispute. The status of a payment dispute partially determines other fields that are returned in the response.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum DisputeStateEnum
     {
