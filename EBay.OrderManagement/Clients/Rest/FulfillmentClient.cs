@@ -53,7 +53,7 @@ public sealed class FulfillmentClient
             {
                 cfg.QueryParameters.FieldGroups = fieldGroups;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -93,7 +93,7 @@ public sealed class FulfillmentClient
             {
                 cfg.QueryParameters.OrderIds = orderIds;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -110,7 +110,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Order[orderId].Issue_refund.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -126,7 +126,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Order[orderId].Shipping_fulfillment.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -143,7 +143,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Order[orderId].Shipping_fulfillment.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -160,7 +160,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Order[orderId].Shipping_fulfillment[fulfillmentId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -176,7 +176,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -196,7 +196,7 @@ public sealed class FulfillmentClient
         {
             cfg.QueryParameters.EvidenceId = evidenceId;
             cfg.QueryParameters.FileId = fileId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -212,7 +212,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].Activity.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -262,7 +262,7 @@ public sealed class FulfillmentClient
             {
                 cfg.QueryParameters.Offset = offset;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -279,7 +279,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].Contest.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -296,7 +296,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].Accept.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -315,7 +315,7 @@ public sealed class FulfillmentClient
             () =>
             {
                 var requestInfo = _kiota.Payment_dispute[paymentDisputeId].Upload_evidence_file.ToPostRequestInformation();
-                RestInvocation.ApplyHeaders(requestInfo.Headers, _config, requestOptions);
+                RestInvocation.ApplyHeaders(requestInfo, _config, requestOptions);
                 return RestInvocation.SendMultipartFileAsync(
                     _adapter,
                     requestInfo,
@@ -340,7 +340,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].Add_evidence.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -357,7 +357,7 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Payment_dispute[paymentDisputeId].Update_evidence.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -374,6 +374,6 @@ public sealed class FulfillmentClient
             accessToken,
             () => _kiota.Order[orderId].Shipping_fulfillment.Create_additional.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }

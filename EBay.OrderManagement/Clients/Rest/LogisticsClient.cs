@@ -49,7 +49,7 @@ public sealed class LogisticsClient
             accessToken,
             () => _kiota.Shipment[shipmentId].Cancel.PostAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -87,7 +87,7 @@ public sealed class LogisticsClient
             () => _kiota.Shipment.Create_from_shipping_quote.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -105,7 +105,7 @@ public sealed class LogisticsClient
             accessToken,
             () => _kiota.Shipment[shipmentId].Download_label_file.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -121,7 +121,7 @@ public sealed class LogisticsClient
             accessToken,
             () => _kiota.Shipment[shipmentId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -147,7 +147,7 @@ public sealed class LogisticsClient
             () => _kiota.Shipping_quote.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -165,6 +165,6 @@ public sealed class LogisticsClient
             accessToken,
             () => _kiota.Shipping_quote[shippingQuoteId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
