@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains shipping information for a fulfillment, including the shipping carrier, the shipping service option, the shipment destination, and the Global Shipping Program reference ID.
+    /// This type contains shipping information for a fulfillment, including the shipping carrier, the shipping service option, the shipment destination, and the international shipping provider reference ID.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingStep : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The unique identifier of the shipping carrier being used to ship the line item. &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; The Trading API&apos;s &lt;a href=&quot;https://developer.ebay.com/devzone/XML/docs/Reference/eBay/GeteBayDetails.html &quot; target=&quot;_blank&quot;&gt;GeteBayDetails&lt;/a&gt; call can be used to retrieve the latest shipping carrier and shipping service option enumeration values.&lt;/span&gt;</summary>
+        /// <summary>The unique identifier of the shipping carrier being used to ship the line item. &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; The Metadata API&apos;s &lt;a href=&quot;/develop/api/sell/metadata_api#sell-metadata_api-shipping:marketplace-getshippingcarriers &quot; target=&quot;_blank&quot;&gt;getShippingCarriers&lt;/a&gt; method can be used to retrieve the latest shipping carrier codes for a marketplace/country.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ShippingCarrierCode { get; set; }
@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string ShippingCarrierCode { get; set; }
 #endif
-        /// <summary>The unique identifier of the shipping service option being used to ship the line item.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Use the Trading API&apos;s &lt;strong&gt;GeteBayDetails&lt;/strong&gt; call to retrieve the latest shipping carrier and shipping service option enumeration values. When making the &lt;a href=&quot;/devzone/XML/docs/Reference/eBay/GeteBayDetails.html &quot; target=&quot;_blank&quot;&gt;GeteBayDetails&lt;/a&gt; call, include the &lt;strong&gt;DetailName&lt;/strong&gt; field in the request payload and set its value to &lt;code&gt;ShippingServiceDetails&lt;/code&gt;. Each valid shipping service option (returned in &lt;strong&gt;ShippingServiceDetails.ShippingService&lt;/strong&gt; field) and corresponding shipping carrier (returned in &lt;strong&gt;ShippingServiceDetails.ShippingCarrier&lt;/strong&gt; field) is returned in response payload.&lt;/span&gt;</summary>
+        /// <summary>The unique identifier of the shipping service option being used to ship the line item.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Use the Metadata API&apos;s &lt;a href=&quot;/develop/api/sell/metadata_api#sell-metadata_api-shipping:marketplace-getshippingservices&quot; target=&quot;_blank&quot;&gt;getShippingServices&lt;/a&gt; method to retrieve the latest shipping service codes for a marketplace/country.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ShippingServiceCode { get; set; }
@@ -45,7 +45,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string ShippingServiceCode { get; set; }
 #endif
-        /// <summary>This container consists of shipping and contact information about the individual or organization to whom the fulfillment package will be shipped.&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; When &lt;strong&gt;FulfillmentInstructionsType&lt;/strong&gt; is &lt;code&gt;FULFILLED_BY_EBAY&lt;/code&gt;, there will be no &lt;strong&gt;shipTo&lt;/strong&gt; address displayed.&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For Digitally Delivered Goods (DDG), this address is the same as the Buyer&apos;s Registration Address.&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For a Global Shipping Program shipment, this is the address of the international shipping provider&apos;s domestic warehouse. The international shipping provider is responsible for delivery to the final destination address. For more information, see &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/global-shipping-addressing.html&quot; target=&quot;_blank&quot;&gt;Addressing Shipments&lt;/a&gt;.&lt;/span&gt;</summary>
+        /// <summary>This container consists of shipping and contact information about the individual or organization to whom the fulfillment package will be shipped.&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; When &lt;strong&gt;FulfillmentInstructionsType&lt;/strong&gt; is &lt;code&gt;FULFILLED_BY_EBAY&lt;/code&gt;, there will be no &lt;strong&gt;shipTo&lt;/strong&gt; address displayed.&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For digital items, this address is the same as the Buyer&apos;s Registration Address.&lt;/span&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For an eBay International Shipping shipment, this is the address of the international shipping provider&apos;s domestic warehouse. The international shipping provider is responsible for delivery to the final destination address.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.ExtendedContact? ShipTo { get; set; }
@@ -53,7 +53,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.ExtendedContact ShipTo { get; set; }
 #endif
-        /// <summary>This is the unique identifer of the Global Shipping Program (GSP) shipment. This field is only returned if the line item is being shipped via GSP (the value of the &lt;strong&gt;fulfillmentStartInstructions.ebaySupportedFulfillment&lt;/strong&gt; field will be &lt;code&gt;true&lt;/code&gt;. The international shipping provider uses the &lt;strong&gt;shipToReferenceId&lt;/strong&gt; value as the primary reference number to retrieve the relevant details about the buyer, the order, and the fulfillment, so the shipment can be completed. &lt;br&gt;&lt;br&gt;Sellers must include this value on the shipping label immediately above the street address of the international shipping provider. &lt;br&gt;&lt;br&gt;Example: &quot;Reference #1234567890123456&quot; &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; This value is the same as the &lt;strong&gt;ShipToAddress.ReferenceID&lt;/strong&gt; value returned by the Trading API&apos;s GetOrders call.&lt;/span&gt;</summary>
+        /// <summary>This is the unique identifer that may be needed for the shipping label if the order is going through an eBay-intermediated international shipping program. This field is generally returned if the &lt;strong&gt;fulfillmentStartInstructions.ebaySupportedFulfillment&lt;/strong&gt; field is returned as &lt;code&gt;true&lt;/code&gt;. The international shipping provider uses the &lt;strong&gt;shipToReferenceId&lt;/strong&gt; value as the primary reference number to retrieve the relevant details about the buyer, the order, and the fulfillment, so the shipment can be completed. &lt;br&gt;&lt;br&gt;Sellers must include this value on the shipping label immediately above the street address of the international shipping provider.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ShipToReferenceId { get; set; }

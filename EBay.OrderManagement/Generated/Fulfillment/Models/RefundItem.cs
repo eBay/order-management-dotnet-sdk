@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type is used if the seller is issuing a refund for one or more individual order line items in a multiple line item order. Otherwise, the seller just uses the orderLevelRefundAmount container to specify the amount of the refund for the entire order.
+    /// This type is used if the seller is issuing a refund for one or more individual order line items in a multiple line item order. Otherwise, the seller just uses the &lt;strong&gt;orderLevelRefundAmount&lt;/strong&gt; container to specify the amount of the refund for the entire order.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class RefundItem : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This container is needed if the seller is issuing a refund for an individual order line item, and wishes to use an item ID/transaction ID pair to identify the order line item.&lt;br&gt;&lt;br&gt;Either this container or the &lt;strong&gt;lineItemId&lt;/strong&gt; field is needed to identify an individual order line item that will receive a refund. &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; This container should &lt;strong&gt;only&lt;/strong&gt; be used if a seller is using the&lt;a href=&quot;https://developer.ebay.com/devzone/xml/docs/reference/ebay/getorders.html&quot; target=&quot;_blank&quot;&gt;getOrders&lt;/a&gt; method of the &lt;strong&gt;Trading API&lt;/strong&gt;.&lt;/span&gt;</summary>
+        /// <summary>This container is needed if the seller is issuing a refund for an individual order line item, and wishes to use an item ID/transaction ID pair to identify the order line item.&lt;br&gt;&lt;br&gt;Either this container or the &lt;strong&gt;lineItemId&lt;/strong&gt; field is needed to identify an individual order line item that will receive a refund. &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; This container should &lt;strong&gt;only&lt;/strong&gt; be used if a user is still using the legacy &lt;a href=&quot;https://developer.ebay.com/devzone/xml/docs/reference/ebay/getorders.html&quot; target=&quot;_blank&quot;&gt;GetOrders&lt;/a&gt; call of the &lt;strong&gt;Trading API&lt;/strong&gt;.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.LegacyReference? LegacyReference { get; set; }

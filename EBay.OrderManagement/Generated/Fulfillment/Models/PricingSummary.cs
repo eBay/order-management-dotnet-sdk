@@ -61,7 +61,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount Fee { get; set; }
 #endif
-        /// <summary>This container shows the total amount of all item price discounts (including promotions) that apply to the order and reduce its cost to the buyer. This should be a negative real number. &lt;br&gt;&lt;br&gt;This container is only returned if special discounts are being applied to the order.</summary>
+        /// <summary>This container shows the total amount of all item price discounts that apply to the order and reduce its cost to the buyer. This should be a negative real number. &lt;br&gt;&lt;br&gt;This container is only returned if special discounts are being applied to the order.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount? PriceDiscount { get; set; }

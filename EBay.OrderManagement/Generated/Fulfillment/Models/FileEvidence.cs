@@ -22,7 +22,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type is used to store the unique identifier of an evidence file. Evidence files are used by seller to contest a payment dispute.
+    /// This type is used to store the unique identifier of an evidence file. Evidence files are used by seller to contest or address a payment dispute.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class FileEvidence : IAdditionalDataHolder, IParsable

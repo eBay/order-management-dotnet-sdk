@@ -26,6 +26,10 @@ namespace EBay.OrderManagement.Generated.GraphQL
     public enum ReturnReasonInput
     {
         /// <summary>
+        /// This enum value indicates that the item is being returned because the item arrived later than expected.
+        /// </summary>
+        ArrivedLate,
+        /// <summary>
         /// This enum value indicates that the item is being returned because it is counterfeit.
         /// </summary>
         Counterfeit,
@@ -74,6 +78,10 @@ namespace EBay.OrderManagement.Generated.GraphQL
         /// </summary>
         Undisclosed,
         /// <summary>
+        /// This enum value indicates that the item is being returned because the buyer is exercising their right of withdrawal.
+        /// </summary>
+        WithdrawFromPurchaseContract,
+        /// <summary>
         /// This enum value indicates that the item is being returned as the wrong item was received instead of the one that was purchased.
         /// </summary>
         WrongItemReceived
@@ -85,6 +93,7 @@ namespace EBay.OrderManagement.Generated.GraphQL
         {
             return value switch
             {
+                "ARRIVED_LATE" => ReturnReasonInput.ArrivedLate,
                 "COUNTERFEIT" => ReturnReasonInput.Counterfeit,
                 "DAMAGED_ITEM_RECEIVED" => ReturnReasonInput.DamagedItemReceived,
                 "DEFECTIVE" => ReturnReasonInput.Defective,
@@ -97,6 +106,7 @@ namespace EBay.OrderManagement.Generated.GraphQL
                 "ORDERED_ACCIDENTALLY" => ReturnReasonInput.OrderedAccidentally,
                 "ORDERED_WRONG_SIZE" => ReturnReasonInput.OrderedWrongSize,
                 "UNDISCLOSED" => ReturnReasonInput.Undisclosed,
+                "WITHDRAW_FROM_PURCHASE_CONTRACT" => ReturnReasonInput.WithdrawFromPurchaseContract,
                 "WRONG_ITEM_RECEIVED" => ReturnReasonInput.WrongItemReceived,
                 _ => throw new GraphQLResultException($"String value '{value}' can't be converted to enum ReturnReasonInput")
             };
@@ -106,6 +116,7 @@ namespace EBay.OrderManagement.Generated.GraphQL
         {
             return value switch
             {
+                ReturnReasonInput.ArrivedLate => "ARRIVED_LATE",
                 ReturnReasonInput.Counterfeit => "COUNTERFEIT",
                 ReturnReasonInput.DamagedItemReceived => "DAMAGED_ITEM_RECEIVED",
                 ReturnReasonInput.Defective => "DEFECTIVE",
@@ -118,6 +129,7 @@ namespace EBay.OrderManagement.Generated.GraphQL
                 ReturnReasonInput.OrderedAccidentally => "ORDERED_ACCIDENTALLY",
                 ReturnReasonInput.OrderedWrongSize => "ORDERED_WRONG_SIZE",
                 ReturnReasonInput.Undisclosed => "UNDISCLOSED",
+                ReturnReasonInput.WithdrawFromPurchaseContract => "WITHDRAW_FROM_PURCHASE_CONTRACT",
                 ReturnReasonInput.WrongItemReceived => "WRONG_ITEM_RECEIVED",
                 _ => throw new global::System.ArgumentException($"Enum ReturnReasonInput value '{value}' can't be converted to string")
             };

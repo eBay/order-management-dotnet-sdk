@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string LineItemId { get; set; }
 #endif
-        /// <summary>This is the number of lineItems associated with the &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-shipping_fulfillment-createshippingfulfillment.shippingfulfillmentdetails.trackingnumber&quot; target=&quot;_blank&quot;&gt;trackingNumber&lt;/a&gt; specified by the seller. This must be a whole number greater than zero (0).&lt;br&gt;&lt;br&gt;&lt;strong&gt;Default:&lt;/strong&gt; 1</summary>
+        /// <summary>This is the number of line items associated with the &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-shipping_fulfillment-createshippingfulfillment.shippingfulfillmentdetails.trackingnumber&quot; target=&quot;_blank&quot;&gt;trackingNumber&lt;/a&gt; specified by the seller.</summary>
         public int? Quantity { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemReference"/> and sets the default values.

@@ -29,7 +29,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This container consists of information about the order&apos;s buyer. At this time, only the buyer&apos;s eBay user ID is returned, but it&apos;s possible that more buyer information can be added to this container in the future.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Effective September 26, 2025, select developers will no longer receive username data for U.S. users through this field. Instead, an immutable user ID will be returned in its place. For more information, please refer to &lt;a href=&quot;/api-docs/static/data-handling-update.html&quot; target=&quot;_blank&quot;&gt;Data Handling Compliance&lt;/a&gt;. &lt;/span&gt;</summary>
+        /// <summary>This container consists of information about the order&apos;s buyer. &lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Effective September 26, 2025, select developers will no longer receive username data for U.S. users through this container. Instead, an immutable user ID will be returned in its place. For more information, please refer to &lt;a href=&quot;/api-docs/static/data-handling-update.html&quot; target=&quot;_blank&quot;&gt;Data Handling Compliance&lt;/a&gt;. &lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Buyer? Buyer { get; set; }
@@ -57,7 +57,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
         public DateTimeOffset? CreationDate { get; set; }
         /// <summary>This field is only returned if &lt;code&gt;true&lt;/code&gt; and indicates that eBay will collect tax (US state-mandated sales tax, Federal and Provincial Sales Tax in Canada, &apos;Goods and Services&apos; tax in Canada, Australia, and New Zealand, and VAT collected for UK and EU countries,) for at least one line item in the order, and remit the tax to the taxing authority of the buyer&apos;s residence. If this field is returned, the seller should search for one or more &lt;strong&gt;ebayCollectAndRemitTaxes&lt;/strong&gt; containers at the line item level to get more information about the type of tax and the amount.</summary>
         public bool? EbayCollectAndRemitTax { get; set; }
-        /// <summary>This array contains a list of one or more &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-shipping_fulfillment-getshippingfulfillment&quot; target=&quot;_blank&quot;&gt;getShippingFulfillment&lt;/a&gt; call URIs that can be used to retrieve shipping fulfillments that have been set up for the order.</summary>
+        /// <summary>This array contains a list of one or more &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-shipping_fulfillment-getshippingfulfillment&quot; target=&quot;_blank&quot;&gt;getShippingFulfillment&lt;/a&gt; call URIs that can be used to retrieve shipping fulfillments that have been set up for the order. An order can have more than one fulfillment, so this array can contain multiple URIs (for example, when additional fulfillments were created with &lt;strong&gt;createAdditionalShippingFulfillment&lt;/strong&gt;).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? FulfillmentHrefs { get; set; }
@@ -65,7 +65,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<string> FulfillmentHrefs { get; set; }
 #endif
-        /// <summary>This container consists of a set of specifications for fulfilling the order, including the type of fulfillment, shipping carrier and service, shipping address, and estimated delivery window. These instructions are derived from the buyer&apos;s and seller&apos;s eBay account preferences, the listing parameters, and the buyer&apos;s checkout selections. The seller can use them as a starting point for packaging, addressing, and shipping the order.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Although this container is presented as an array, it currently returns only one set of fulfillment specifications. Additional array members will be supported in future functionality.&lt;/span&gt;</summary>
+        /// <summary>This container consists of a set of specifications for fulfilling the order, including the type of fulfillment, shipping carrier and service, shipping address, and estimated delivery window. These instructions are derived from the buyer&apos;s and seller&apos;s eBay account preferences, the listing parameters, and the buyer&apos;s checkout selections. The seller can use them as a starting point for packaging, addressing, and shipping the order.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; Although this container is presented as an array, it currently returns only one set of fulfillment specifications.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.FulfillmentStartInstruction>? FulfillmentStartInstructions { get; set; }
@@ -111,7 +111,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.PricingSummary PricingSummary { get; set; }
 #endif
-        /// <summary>This container is returned for orders that are eligible for eBay&apos;s Authenticity Guarantee service. The seller ships Authenticity Guarantee service items to the authentication partner instead of the buyer. The authenticator address is found in the &lt;code&gt;fulfillmentStartInstructions.shippingStep.shipTo&lt;/code&gt; container. If the item is successfully authenticated, the authenticator will ship the item to the buyer.</summary>
+        /// <summary>This container is returned for orders that are eligible for different eBay programs/features such as Authenticity Guarantee, eBay-managed shipping, PSA Vault, or eBay International Shipping.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Program? Program { get; set; }
@@ -119,7 +119,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Program Program { get; set; }
 #endif
-        /// <summary>An eBay-generated identifier that is used to identify and manage orders through the Selling Manager and Selling Manager Pro tools. This order identifier can also be found on the Orders grid page and in the Sales Record pages in Seller Hub. A &lt;strong&gt;salesRecordReference&lt;/strong&gt; number is only generated and returned at the order level, and not at the order line item level.&lt;br&gt;&lt;br&gt; In cases where the seller does not have a Selling Manager or Selling Manager Pro subscription nor access to Seller Hub, this field may not be returned.</summary>
+        /// <summary>This field is deprecated. It was historically used in conjunction with Selling Manager Pro tool, but this tool was replaced with Seller Hub. If this field is returned with an order, it has no practical use and can be ignored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? SalesRecordReference { get; set; }

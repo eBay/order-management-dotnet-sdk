@@ -61,7 +61,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount ShippingCost { get; set; }
 #endif
-        /// <summary>This field shows the fee due to eBay&apos;s international shipping provider for a line item that is being shipped through the Global Shipping Program.&lt;br&gt;&lt;br&gt;This container is only returned for line items being shipped internationally through the Global Shipping Program, which is currently only supported in the US and UK marketplaces.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; The value returned for this field will always be &lt;code&gt;0.0&lt;/code&gt; for line items sold in the UK marketplace.&lt;/span&gt;</summary>
+        /// <summary>This field shows the fee due to eBay&apos;s international shipping partner for a line item that is being shipped through the eBay International Shipping (eIS) program.&lt;br&gt;&lt;br&gt;This container is only returned for line items being shipped internationally through the eIS program, which is available for eligible sellers in the US, CA, UK, and DE.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount? ShippingIntermediationFee { get; set; }

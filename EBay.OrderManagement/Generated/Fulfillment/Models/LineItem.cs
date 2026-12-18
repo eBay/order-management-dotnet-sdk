@@ -29,7 +29,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This array contains information about one or more sales promotions or discounts applied to the line item. It is always returned, but will be returned as an empty array if no special sales promotions or discounts apply to the order line item.</summary>
+        /// <summary>This array contains information about one or more discounts applied to the line item. It is always returned, but will be returned as an empty array if no special discounts apply to the order line item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.AppliedPromotion>? AppliedPromotions { get; set; }
@@ -61,7 +61,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.DeliveryCost DeliveryCost { get; set; }
 #endif
-        /// <summary>The cost of the line item after applying any discounts. This container is only returned if the order line item was discounted through a promotion.</summary>
+        /// <summary>The cost of the line item after applying any discounts. This container is only returned if the order line item was discounted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount? DiscountedLineItemCost { get; set; }
@@ -133,7 +133,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount LineItemCost { get; set; }
 #endif
-        /// <summary>This container consists of information related to shipping dates and expectations, including the &apos;ship-by date&apos; and expected delivery windows that are based on the seller&apos;s stated handling time and the shipping service option that will be used. These fields provide guidance on making sure expected delivery dates are made, whether the order is an &lt;em&gt;eBay Guaranteed Delivery&lt;/em&gt; order or a non-guaranteed delivery order.</summary>
+        /// <summary>This container consists of information related to shipping dates and expectations, including the &apos;ship-by date&apos; and expected delivery windows that are based on the seller&apos;s stated handling time and the shipping service option that will be used. These fields provide guidance on making sure expected delivery dates are made.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemFulfillmentInstructions? LineItemFulfillmentInstructions { get; set; }
@@ -143,7 +143,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #endif
         /// <summary>This enumeration value indicates the current fulfillment status of the line item.</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemFulfillmentStatusEnum? LineItemFulfillmentStatus { get; set; }
-        /// <summary>This is the unique identifier of an eBay order line item. This field is created as soon as there is a commitment to buy from the seller.</summary>
+        /// <summary>This is the unique identifier of an eBay order line item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LineItemId { get; set; }
@@ -161,7 +161,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #endif
         /// <summary>The unique identifier of the eBay marketplace where the line item was listed.</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.MarketplaceIdEnum? ListingMarketplaceId { get; set; }
-        /// <summary>Contains information about the eBay programs, if any, under which the line item was listed.</summary>
+        /// <summary>This container is returned to indicate one or more of the following three things: the line item is eligible for buyer protection, the line item resulted from an accepted Best Offer, and/or the line item was purchased via a clickable ad link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemProperties? Properties { get; set; }
@@ -183,7 +183,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemRefund> Refunds { get; set; }
 #endif
-        /// <summary>Seller-defined Stock-Keeping Unit (SKU). This inventory identifier must be unique within the seller&apos;s eBay inventory. SKUs are optional when listing in the legacy Trading API system, but SKUs are required when listing items through the Inventory API model.</summary>
+        /// <summary>The seller-defined Stock-Keeping Unit (SKU). SKUs are required for all multiple-SKU listings, but are optional for single-SKU listings created through the &lt;strong&gt;GQL Listing API&lt;/strong&gt; or &lt;strong&gt;Trading API&lt;/strong&gt;. The &lt;strong&gt;Inventory API&lt;/strong&gt; requires SKUs for single and multiple-SKU listings.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Sku { get; set; }
@@ -191,9 +191,9 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string Sku { get; set; }
 #endif
-        /// <summary>The eBay listing type of the line item. The most common listing types are &lt;code&gt;AUCTION&lt;/code&gt; and &lt;code&gt;FIXED_PRICE&lt;/code&gt;.</summary>
+        /// <summary>The listing type used to sell the line item. The most common listing types are &lt;code&gt;AUCTION&lt;/code&gt; and &lt;code&gt;FIXED_PRICE&lt;/code&gt;.</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.SoldFormatEnum? SoldFormat { get; set; }
-        /// <summary>Contains a list of taxes applied to the line item, if any. This array is always returned, but will be returned as empty if no taxes are applicable to the line item.</summary>
+        /// <summary>This array contains a list of taxes applied to the line item, if any. This array is always returned, but will be returned as empty if no taxes are applicable to the line item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.Tax>? Taxes { get; set; }
@@ -201,7 +201,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.Tax> Taxes { get; set; }
 #endif
-        /// <summary>The title of the listing.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; The Item ID value for the listing will be returned in this field instead of the actual title if this particular listing is on-hold due to an eBay policy violation.&lt;/span&gt;</summary>
+        /// <summary>The title of the listing that the line item belongs to.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; The Item ID value for the listing will be returned in this field instead of the actual title if this particular listing is on-hold due to an eBay policy violation.&lt;/span&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Title { get; set; }
@@ -217,7 +217,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount Total { get; set; }
 #endif
-        /// <summary>An array of aspect name-value pairs that identifies the specific variation of a multi-variation listing. This array can contain multiple name-value pairs, such as &lt;code&gt;color:blue&lt;/code&gt; and &lt;code&gt;size:large&lt;/code&gt;, and will only be returned for orders created from a multiple-variation listing.</summary>
+        /// <summary>An array of aspect name-value pairs that identifies the specific variation of a multiple-variation listing. This array can contain multiple name-value pairs, such as &lt;code&gt;color:blue&lt;/code&gt; and &lt;code&gt;size:large&lt;/code&gt;, and will only be returned for orders created from a multiple-variation listing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.NameValuePair>? VariationAspects { get; set; }

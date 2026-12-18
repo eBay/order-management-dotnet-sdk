@@ -69,7 +69,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string ClosedDate { get; set; }
 #endif
-        /// <summary>This container shows any evidence that has been provided by the seller to contest the payment dispute. Evidence may include shipment tracking information, proof of authentication documentation, image(s) to proof that an item is as described, or financial documentation/invoice.&lt;br&gt;&lt;br&gt;This container is only returned if the seller has provided at least one document used as evidence against the payment dispute.</summary>
+        /// <summary>This array shows details on evidence that has been provided by the seller to contest/address the payment dispute. An evidence file may include shipment tracking information, proof of authentication documentation, image(s) to prove that an item is as described, or financial documentation/invoice.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.DisputeEvidence>? Evidence { get; set; }
@@ -77,7 +77,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.DisputeEvidence> Evidence { get; set; }
 #endif
-        /// <summary>This container is returned if one or more evidence documents are being requested from the seller.</summary>
+        /// <summary>This array is returned if one or more evidence documents are being requested from the seller.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.EvidenceRequest>? EvidenceRequests { get; set; }
@@ -101,7 +101,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.MonetaryTransaction> MonetaryTransactions { get; set; }
 #endif
-        /// <summary>This field shows information that the seller provides about the dispute, such as the basis for the dispute, any relevant evidence, tracking numbers, and so forth.&lt;br&gt;&lt;br&gt;This field is limited to 1000 characters.</summary>
+        /// <summary>This field shows information that the seller provides about the dispute, such as the basis for the dispute, any relevant evidence, tracking numbers, and so forth.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Max Length&lt;/strong&gt;: 1000 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Note { get; set; }

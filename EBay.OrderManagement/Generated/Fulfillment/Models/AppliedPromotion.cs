@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains information about a sales promotion that is applied to a line item.
+    /// This type contains information about an seller-created discount that is applied to a line item.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AppliedPromotion : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>A description of the applied sales promotion.</summary>
+        /// <summary>A description of the seller-created discount .</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get; set; }
@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string Description { get; set; }
 #endif
-        /// <summary>The monetary amount of the sales promotion.</summary>
+        /// <summary>The monetary amount of the discount that the buyer will receive.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount? DiscountAmount { get; set; }
@@ -45,7 +45,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Amount DiscountAmount { get; set; }
 #endif
-        /// <summary>An eBay-generated unique identifier of the sales promotion.&lt;br&gt;&lt;br&gt; Multiple types of sales promotions are available to eBay Store owners, including order size/volume discounts, shipping discounts, special coupons, and price markdowns. Sales promotions can be managed through the Marketing tab of Seller Hub in My eBay or by using the Marketing API&apos;s &lt;strong&gt;createItemPromotion&lt;/strong&gt; method.</summary>
+        /// <summary>An eBay-generated unique identifier of the seller-created discount.&lt;br&gt;&lt;br&gt; Multiple types of discounts are available to eBay sellers, including order size/volume discounts, shipping discounts, special coupons, and price markdowns. Discounts can be managed through the Marketing tab of Seller Hub in My eBay or by using the Marketing API&apos;s &lt;strong&gt;createItemPromotion&lt;/strong&gt; method.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PromotionId { get; set; }

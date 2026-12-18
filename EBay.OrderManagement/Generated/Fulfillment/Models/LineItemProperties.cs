@@ -31,7 +31,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>A value of &lt;code&gt;true&lt;/code&gt; indicates that the line item is covered by eBay&apos;s Buyer Protection program.</summary>
         public bool? BuyerProtection { get; set; }
-        /// <summary>This field is only returned if &lt;code&gt;true&lt;/code&gt; and indicates that the purchase occurred by the buyer and seller mutually agreeing on a Best Offer amount. The Best Offer feature can be set up for any listing type, but if this feature is set up for an auction listing, it will no longer be available once a bid has been placed on the listing.</summary>
+        /// <summary>This field is only returned if &lt;code&gt;true&lt;/code&gt; and indicates that the purchase occurred by the buyer and seller mutually agreeing on a Best Offer amount.</summary>
         public bool? FromBestOffer { get; set; }
         /// <summary>This field is only returned if &lt;code&gt;true&lt;/code&gt; and indicates that the line item was sold as a result of a seller&apos;s ad campaign.</summary>
         public bool? SoldViaAdCampaign { get; set; }
