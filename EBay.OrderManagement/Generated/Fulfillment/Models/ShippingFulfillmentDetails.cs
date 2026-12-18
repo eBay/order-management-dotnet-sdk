@@ -22,7 +22,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains the details for creating a fulfillment for an order.
+    /// This type contains the details for creating a fulfillment for an order. Use this type with &lt;strong&gt;createShippingFulfillment&lt;/strong&gt; to create the initial fulfillment for a shipment/package, or to replace the originally submitted fulfillment details. To create an additional fulfillment that coexists with an existing one, use &lt;strong&gt;createAdditionalShippingFulfillment&lt;/strong&gt; instead.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingFulfillmentDetails : IAdditionalDataHolder, IParsable

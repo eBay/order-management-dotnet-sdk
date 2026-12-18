@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// The base type used by the request payload of the issueRefund method.
+    /// The base type used by the request payload of the &lt;strong&gt;issueRefund&lt;/strong&gt; method.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class IssueRefundRequest : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This free-text field allows the seller to clarify why the refund is being issued to the buyer. Max Length: 1000</summary>
+        /// <summary>This free-text field allows the seller to clarify why the refund is being issued to the buyer. &lt;br&gt;&lt;br&gt;&lt;strong&gt;Max Length&lt;/strong&gt;: 1000</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Comment { get; set; }
@@ -47,7 +47,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #endif
         /// <summary>The enumeration value passed in this field indicates the reason for the refund. One of the defined enumeration values in the &lt;strong&gt;ReasonForRefundEnum&lt;/strong&gt; type must be used.&lt;br&gt;&lt;br&gt;This field is required, and it is highly recommended that sellers use the correct refund reason, especially in the case of a buyer-requested cancellation or &apos;buyer remorse&apos; return to indicate that there was nothing wrong with the item(s) or with the shipment of the order.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; If issuing refunds for more than one order line item, keep in mind that the refund reason must be the same for each of the order line items. If the refund reason is different for one or more order line items in an order, the seller would need to make separate &lt;strong&gt;issueRefund&lt;/strong&gt; calls, one for each refund reason. &lt;/span&gt;</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.ReasonForRefundEnum? ReasonForRefund { get; set; }
-        /// <summary>The refundItems array is only required if the seller is issuing a refund for one or more individual order line items in a multiple line item order. Otherwise, the seller just uses the orderLevelRefundAmount container to specify the amount of the refund for the entire order.</summary>
+        /// <summary>The &lt;strong&gt;refundItems&lt;/strong&gt; array is only required if the seller is issuing a refund for one or more individual order line items in a multiple line item order. Otherwise, the seller just uses the &lt;strong&gt;orderLevelRefundAmount&lt;/strong&gt; container to specify the amount of the refund for the entire order.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.RefundItem>? RefundItems { get; set; }

@@ -48,10 +48,10 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Order.Item.Issue_refund
         {
         }
         /// <summary>
-        /// This method allows a seller to issue a full or partial refund to a buyer for an order. Full or partial refunds can be issued at the order level or line item level. The refunds issued through this method are processed asynchronously, so the refund will not show as &apos;Refunded&apos; right away. A seller will have to make a subsequent getOrder call to check the status of the refund. The status of an order refund can be found in the paymentSummary.refunds.refundStatus field of the getOrder response.
+        /// This method allows a seller to issue a full or partial refund to a buyer for an order. Full or partial refunds can be issued at the order level or line item level. The refunds issued through this method are processed asynchronously, so the refund will not show as &apos;Refunded&apos; right away. A seller will have to make a subsequent &lt;strong&gt;getOrder&lt;/strong&gt; method to check the status of the refund. The status of an order refund can be found in the paymentSummary.refunds.refundStatus field of the getOrder response.
         /// </summary>
         /// <returns>A <see cref="global::EBay.OrderManagement.Generated.Fulfillment.Models.Refund"/></returns>
-        /// <param name="body">The base type used by the request payload of the issueRefund method.</param>
+        /// <param name="body">The base type used by the request payload of the &lt;strong&gt;issueRefund&lt;/strong&gt; method.</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::EBay.OrderManagement.Generated.Fulfillment.Models.ErrorResponse">When receiving a 400 status code</exception>
@@ -83,10 +83,10 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Order.Item.Issue_refund
             return await RequestAdapter.SendAsync<global::EBay.OrderManagement.Generated.Fulfillment.Models.Refund>(requestInfo, global::EBay.OrderManagement.Generated.Fulfillment.Models.Refund.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// This method allows a seller to issue a full or partial refund to a buyer for an order. Full or partial refunds can be issued at the order level or line item level. The refunds issued through this method are processed asynchronously, so the refund will not show as &apos;Refunded&apos; right away. A seller will have to make a subsequent getOrder call to check the status of the refund. The status of an order refund can be found in the paymentSummary.refunds.refundStatus field of the getOrder response.
+        /// This method allows a seller to issue a full or partial refund to a buyer for an order. Full or partial refunds can be issued at the order level or line item level. The refunds issued through this method are processed asynchronously, so the refund will not show as &apos;Refunded&apos; right away. A seller will have to make a subsequent &lt;strong&gt;getOrder&lt;/strong&gt; method to check the status of the refund. The status of an order refund can be found in the paymentSummary.refunds.refundStatus field of the getOrder response.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
-        /// <param name="body">The base type used by the request payload of the issueRefund method.</param>
+        /// <param name="body">The base type used by the request payload of the &lt;strong&gt;issueRefund&lt;/strong&gt; method.</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

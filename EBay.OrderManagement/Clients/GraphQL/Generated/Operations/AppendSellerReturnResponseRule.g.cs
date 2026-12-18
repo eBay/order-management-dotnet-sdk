@@ -263,6 +263,13 @@ namespace EBay.OrderManagement.Generated.GraphQL
     }
 
     /// <summary>
+    /// This type indicates that the item is returned because the item arrived later than expected. Displays as **Arrived Late**.
+    /// </summary>
+    public partial interface IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate : IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList
+    {
+    }
+
+    /// <summary>
     /// This type indicates the item is returned because it is counterfeit. Displays as **Counterfeit**.
     /// </summary>
     public partial interface IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_Counterfeit : IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList
@@ -357,6 +364,13 @@ namespace EBay.OrderManagement.Generated.GraphQL
     /// This type indicates that item is being returned for other reasons not listed here, and displays as **Other**.
     /// </summary>
     public partial interface IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_OtherReturnReason : IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList
+    {
+    }
+
+    /// <summary>
+    /// This type indicates that the buyer is returning the item by exercising their legal right to withdraw from the purchase contract. Displays as **Right of Withdrawal**
+    /// </summary>
+    public partial interface IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal : IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList
     {
     }
 
@@ -1370,6 +1384,90 @@ namespace EBay.OrderManagement.Generated.GraphQL
                 if (ReturnRuleListingGroupId is not null)
                 {
                     hash ^= 397 * ReturnRuleListingGroupId.GetHashCode();
+                }
+                return hash;
+            }
+        }
+    }
+
+    /// <summary>
+    /// This type indicates that the item is returned because the item arrived later than expected. Displays as **Arrived Late**.
+    /// </summary>
+    public partial class AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate : global::System.IEquatable<AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate>, IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate
+    {
+        public AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate(string code, string displayText)
+        {
+            this.Code = code;
+            this.DisplayText = displayText;
+        }
+
+        /// <summary>
+        /// A machine-readable code identifying the return reason. Examples include: `DID_NOT_LIKE_ITEM`, `ORDERED_ACCIDENTALLY`, `ORDERED_WRONG_SIZE`, and similar codes in alphanumeric format with underscores.
+        ///
+        /// **Maximum length**: 100 characters
+        /// </summary>
+        public string Code { get; }
+
+        /// <summary>
+        /// A human-readable return reason that is intended for display only. This alphanumeric string is not localized and may change without notice.
+        ///
+        /// **Maximum length**: 100 characters.
+        /// </summary>
+        public string DisplayText { get; }
+
+        public virtual bool Equals(AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate? other)
+        {
+            if (ReferenceEquals(null, other))
+            {
+                return false;
+            }
+
+            if (ReferenceEquals(this, other))
+            {
+                return true;
+            }
+
+            if (other.GetType() != GetType())
+            {
+                return false;
+            }
+
+            return global::System.Object.Equals(Code, other.Code)
+                && global::System.Object.Equals(DisplayText, other.DisplayText);
+        }
+
+        public override bool Equals(object? obj)
+        {
+            if (ReferenceEquals(null, obj))
+            {
+                return false;
+            }
+
+            if (ReferenceEquals(this, obj))
+            {
+                return true;
+            }
+
+            if (obj.GetType() != GetType())
+            {
+                return false;
+            }
+
+            return Equals((AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate)obj);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                int hash = 5;
+                if (Code is not null)
+                {
+                    hash ^= 397 * Code.GetHashCode();
+                }
+                if (DisplayText is not null)
+                {
+                    hash ^= 397 * DisplayText.GetHashCode();
                 }
                 return hash;
             }
@@ -2532,6 +2630,90 @@ namespace EBay.OrderManagement.Generated.GraphQL
             }
 
             return Equals((AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_OtherReturnReason)obj);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                int hash = 5;
+                if (Code is not null)
+                {
+                    hash ^= 397 * Code.GetHashCode();
+                }
+                if (DisplayText is not null)
+                {
+                    hash ^= 397 * DisplayText.GetHashCode();
+                }
+                return hash;
+            }
+        }
+    }
+
+    /// <summary>
+    /// This type indicates that the buyer is returning the item by exercising their legal right to withdraw from the purchase contract. Displays as **Right of Withdrawal**
+    /// </summary>
+    public partial class AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal : global::System.IEquatable<AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal>, IAppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal
+    {
+        public AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal(string code, string displayText)
+        {
+            this.Code = code;
+            this.DisplayText = displayText;
+        }
+
+        /// <summary>
+        /// A machine-readable code identifying the return reason. Examples include: `DID_NOT_LIKE_ITEM`, `ORDERED_ACCIDENTALLY`, `ORDERED_WRONG_SIZE`, and similar codes in alphanumeric format with underscores.
+        ///
+        /// **Maximum length**: 100 characters
+        /// </summary>
+        public string Code { get; }
+
+        /// <summary>
+        /// A human-readable return reason that is intended for display only. This alphanumeric string is not localized and may change without notice.
+        ///
+        /// **Maximum length**: 100 characters.
+        /// </summary>
+        public string DisplayText { get; }
+
+        public virtual bool Equals(AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal? other)
+        {
+            if (ReferenceEquals(null, other))
+            {
+                return false;
+            }
+
+            if (ReferenceEquals(this, other))
+            {
+                return true;
+            }
+
+            if (other.GetType() != GetType())
+            {
+                return false;
+            }
+
+            return global::System.Object.Equals(Code, other.Code)
+                && global::System.Object.Equals(DisplayText, other.DisplayText);
+        }
+
+        public override bool Equals(object? obj)
+        {
+            if (ReferenceEquals(null, obj))
+            {
+                return false;
+            }
+
+            if (ReferenceEquals(this, obj))
+            {
+                return true;
+            }
+
+            if (obj.GetType() != GetType())
+            {
+                return false;
+            }
+
+            return Equals((AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal)obj);
         }
 
         public override int GetHashCode()
@@ -4646,6 +4828,10 @@ namespace EBay.OrderManagement.Generated.GraphQL
             var typename = GraphQLJson.ReadTypename(element);
             switch (typename)
             {
+            case "ArrivedLate":
+                return new AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_ArrivedLate(
+                    GraphQLJson.ReadString(GraphQLJson.Required(element, "code")),
+                    GraphQLJson.ReadString(GraphQLJson.Required(element, "displayText")));
             case "Counterfeit":
                 return new AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_Counterfeit(
                     GraphQLJson.ReadString(GraphQLJson.Required(element, "code")),
@@ -4700,6 +4886,10 @@ namespace EBay.OrderManagement.Generated.GraphQL
                     GraphQLJson.ReadString(GraphQLJson.Required(element, "displayText")));
             case "OtherReturnReason":
                 return new AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_OtherReturnReason(
+                    GraphQLJson.ReadString(GraphQLJson.Required(element, "code")),
+                    GraphQLJson.ReadString(GraphQLJson.Required(element, "displayText")));
+            case "PurchaseContractWithdrawal":
+                return new AppendSellerReturnResponseRule_AppendSellerReturnResponseRule_ConditionSet_Conditions_ReturnReasonList_PurchaseContractWithdrawal(
                     GraphQLJson.ReadString(GraphQLJson.Required(element, "code")),
                     GraphQLJson.ReadString(GraphQLJson.Required(element, "displayText")));
             case "ReturnReasonUndisclosed":

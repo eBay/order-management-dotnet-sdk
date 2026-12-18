@@ -22,7 +22,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains the details for creating an additional shipping fulfillment for an order that is being shipped in multiple packages.
+    /// This type contains the details for creating an additional shipping fulfillment for an order that is being shipped in multiple packages. The additional shipping fulfillment is always created as a new fulfillment that coexists with the existing fulfillments for the order.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingTrackingDetails : IAdditionalDataHolder, IParsable

@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.AppointmentDetails Appointment { get; set; }
 #endif
-        /// <summary>This field is reserved for internal or future use. &lt;!-- Destination time zone. This is time zone id from Olson database. Example: America/Los_Angeles. Delivery dates are calculated relative to this time zone. --&gt;</summary>
+        /// <summary>This field is reserved for internal or future use.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? DestinationTimeZone { get; set; }
@@ -45,9 +45,9 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string DestinationTimeZone { get; set; }
 #endif
-        /// <summary>This field is only returned if its value is &lt;code&gt;true&lt;/code&gt; and indicates that the fulfillment will be shipped via eBay&apos;s Global Shipping Program, eBay International Shipping, or the Authenticity Guarantee service program. &lt;br&gt;&lt;br&gt;For more information, see the &lt;a href=&quot;https://www.ebay.com/help/selling/shipping-items/setting-shipping-options/global-shipping-program?id=4646 &quot; target=&quot;_blank&quot;&gt;Global Shipping Program&lt;/a&gt; help topic.</summary>
+        /// <summary>This field is only returned if its value is &lt;code&gt;true&lt;/code&gt; and indicates that the order will be shipped to the buyer by the eBay International Shipping partner, by the Authenticity Guarantee partner, or by the PSA Vault partner.</summary>
         public bool? EbaySupportedFulfillment { get; set; }
-        /// <summary>This container is only returned if the value of &lt;strong&gt;ebaySupportedFulfillment&lt;/strong&gt; field is &lt;code&gt;true&lt;/code&gt;. &lt;br&gt;&lt;br&gt;This is the final destination address for a Global Shipping Program shipment or an eBay International Shipping shipment, which is usually the recipient&apos;s home. Sellers should not ship directly to this address; instead they should ship this package to their international shipping provider&apos;s domestic warehouse. The international shipping provider is responsible for delivery to the final destination address.&lt;br&gt;&lt;br&gt;For more information, see &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/global-shipping-addressing.html&quot; target=&quot;_blank&quot;&gt;Addressing Shipments&lt;/a&gt;.&lt;p&gt; &lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For Authenticity Guarantee program shipment, this is the address of the authenticator&apos;s warehouse. The authenticator is responsible for delivery to the buyer shipping address.&lt;/span&gt;&lt;/p&gt;</summary>
+        /// <summary>This container is only returned if the value of &lt;strong&gt;ebaySupportedFulfillment&lt;/strong&gt; field is &lt;code&gt;true&lt;/code&gt;. &lt;br&gt;&lt;br&gt;This is the final destination address for an eBay International Shipping shipment, which is usually the buyer&apos;s home. Sellers should not ship directly to this address; instead they should ship this package to their international shipping provider&apos;s domestic warehouse. The international shipping provider is responsible for delivery to the final destination address.&lt;p&gt; &lt;span class=&quot;tablenote&quot;&gt;&lt;strong&gt;Note:&lt;/strong&gt; For Authenticity Guarantee program shipment, this is the address of the authenticator&apos;s warehouse. The authenticator is responsible for delivery to the buyer&apos;s shipping address.&lt;/span&gt;&lt;/p&gt;</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.Address? FinalDestinationAddress { get; set; }
@@ -61,7 +61,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
         public DateTimeOffset? MaxEstimatedDeliveryDate { get; set; }
         /// <summary>This is the estimated earliest date that the fulfillment will be completed. This timestamp is in &lt;a href=&quot;https://www.iso.org/iso-8601-date-and-time-format.html &quot; title=&quot;https://www.iso.org &quot; target=&quot;_blank&quot;&gt;ISO&amp;nbsp;8601&lt;/a&gt; format, which uses the 24-hour Universal Coordinated Time (UTC) clock. This field is not returned if  the value of the &lt;strong&gt;fulfillmentInstructionsType&lt;/strong&gt; field is &lt;code&gt;DIGITAL&lt;/code&gt; or &lt;code&gt;PREPARE_FOR_PICKUP&lt;/code&gt;.  &lt;br&gt;&lt;br&gt;&lt;strong&gt;Format:&lt;/strong&gt; &lt;code&gt;[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss].[sss]Z&lt;/code&gt; &lt;br&gt;&lt;strong&gt;Example:&lt;/strong&gt; &lt;code&gt;2015-08-04T19:09:02.768Z&lt;/code&gt;</summary>
         public DateTimeOffset? MinEstimatedDeliveryDate { get; set; }
-        /// <summary>This container is only returned for In-Store Pickup orders, and it indicates the specific merchant&apos;s store where the buyer will pick up the order. The In-Store Pickup feature is supported in the US, Canada, UK, Germany, and Australia marketplaces.</summary>
+        /// <summary>With the deprecation of the &apos;Buy online, pick up in store&apos; (BOPIS) feature, this container is also deprecated and should no longer be returned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.PickupStep? PickupStep { get; set; }
@@ -69,7 +69,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.PickupStep PickupStep { get; set; }
 #endif
-        /// <summary>This container consists of shipping information for this fulfillment, including the shipping carrier, the shipping service option, and the shipment destination. This container is not returned if the value of the &lt;strong&gt;fulfillmentInstructionsType&lt;/strong&gt; field is &lt;code&gt;DIGITAL&lt;/code&gt;, or for In-Store Pickup orders. &lt;br&gt;&lt;br&gt; For Click and Collect orders, the shipping destination will be a brick-and-mortar store where the buyer will pick up the order.</summary>
+        /// <summary>This container consists of shipping information for this fulfillment, including the shipping carrier, the shipping service option, and the shipment destination. This container is not returned if the value of the &lt;strong&gt;fulfillmentInstructionsType&lt;/strong&gt; field is &lt;code&gt;DIGITAL&lt;/code&gt; or &lt;code&gt;PREPARE_FOR_PICKUP&lt;/code&gt;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.ShippingStep? ShippingStep { get; set; }
