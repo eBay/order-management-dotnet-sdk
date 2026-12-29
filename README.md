@@ -7,7 +7,7 @@ Process and fulfill orders, buy shipping labels, and handle post-order cases. Th
 
 ## Installation
 
-The package `EBay.OrderManagement` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Build from source and add to a local feed:
 
 ```bash
 dotnet pack EBay.OrderManagement -c Release -o artifacts/packages
