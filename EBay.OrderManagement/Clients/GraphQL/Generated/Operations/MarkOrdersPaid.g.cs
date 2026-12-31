@@ -216,7 +216,12 @@ namespace EBay.OrderManagement.Generated.GraphQL
     }
 
     /// <summary>
-    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan. This step is used when the seller is required to physically drop off the package at a designated location such as a post office, retail store, or authorized carrier drop-off point, as part of an intermediated shipping fulfillment. This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps` (the actual execution) within the `logistics` field of an order.
+    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan.
+    /// This step is used when the seller is required to physically drop off the package
+    /// at a designated location such as a post office, retail store, or authorized carrier drop-off point,
+    /// as part of an intermediated shipping fulfillment.
+    /// This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps`
+    /// (the actual execution) within the `logistics` field of an order.
     /// </summary>
     public partial interface IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep : IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps
     {
@@ -570,7 +575,12 @@ namespace EBay.OrderManagement.Generated.GraphQL
     }
 
     /// <summary>
-    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan. This step is used when the seller is required to physically drop off the package at a designated location such as a post office, retail store, or authorized carrier drop-off point, as part of an intermediated shipping fulfillment. This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps` (the actual execution) within the `logistics` field of an order.
+    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan.
+    /// This step is used when the seller is required to physically drop off the package
+    /// at a designated location such as a post office, retail store, or authorized carrier drop-off point,
+    /// as part of an intermediated shipping fulfillment.
+    /// This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps`
+    /// (the actual execution) within the `logistics` field of an order.
     /// </summary>
     public partial interface IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep_1 : IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_1
     {
@@ -1190,7 +1200,12 @@ namespace EBay.OrderManagement.Generated.GraphQL
     }
 
     /// <summary>
-    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan. This step is used when the seller is required to physically drop off the package at a designated location such as a post office, retail store, or authorized carrier drop-off point, as part of an intermediated shipping fulfillment. This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps` (the actual execution) within the `logistics` field of an order.
+    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan.
+    /// This step is used when the seller is required to physically drop off the package
+    /// at a designated location such as a post office, retail store, or authorized carrier drop-off point,
+    /// as part of an intermediated shipping fulfillment.
+    /// This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps`
+    /// (the actual execution) within the `logistics` field of an order.
     /// </summary>
     public partial class MarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep : global::System.IEquatable<MarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep>, IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep
     {
@@ -2762,7 +2777,12 @@ namespace EBay.OrderManagement.Generated.GraphQL
     }
 
     /// <summary>
-    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan. This step is used when the seller is required to physically drop off the package at a designated location such as a post office, retail store, or authorized carrier drop-off point, as part of an intermediated shipping fulfillment. This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps` (the actual execution) within the `logistics` field of an order.
+    /// This type conveys details of a package drop-off logistics step involved in a fulfillment plan.
+    /// This step is used when the seller is required to physically drop off the package
+    /// at a designated location such as a post office, retail store, or authorized carrier drop-off point,
+    /// as part of an intermediated shipping fulfillment.
+    /// This step appears in both `logisticsPlanSteps` (the intended plan) and `logisticsExecutionSteps`
+    /// (the actual execution) within the `logistics` field of an order.
     /// </summary>
     public partial class MarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep_1 : global::System.IEquatable<MarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep_1>, IMarkOrdersPaid_MarkOrdersPaid_MarkPaidOrders_Logistics_FulfillmentPlan_LogisticsPlanSteps_PackageDropOffStep_1
     {

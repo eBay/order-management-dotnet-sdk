@@ -27,7 +27,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PaymentDisputeActivityHistory : IAdditionalDataHolder, IParsable
     {
-        /// <summary>This array holds all activities of a payment dispute, from creation to resolution. For each activity, the activity type, the actor, and a timestamp is shown. The &lt;strong&gt;getActivities&lt;/strong&gt; response is dynamic, and grows with each recorded activity.</summary>
+        /// <summary>This array holds all activities of a payment dispute, from creation to resolution. For each activity, the activity type, the actor, and a timestamp are shown. The &lt;strong&gt;getActivities&lt;/strong&gt; response is dynamic, and grows with each recorded activity.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.PaymentDisputeActivity>? Activity { get; set; }

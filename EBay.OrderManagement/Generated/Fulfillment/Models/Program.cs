@@ -53,7 +53,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.EbayShipping EbayShipping { get; set; }
 #endif
-        /// <summary>This field provides information about the eBay vault program that has been selected for an order. This is returned only for those items that are eligible for the eBay Vault Program.</summary>
+        /// <summary>This field provides information about the PSA vault (formerly called eBay Vault) program that has been selected for an order. This is returned only for those items that are eligible for the PSA Vault Program.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.EbayVaultProgram? EbayVault { get; set; }

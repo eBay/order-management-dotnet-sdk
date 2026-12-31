@@ -22,7 +22,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type is used for seller provided shipment tracking information.
+    /// This type is used for seller-provided shipment tracking information.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class TrackingInfo : IAdditionalDataHolder, IParsable

@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
-    /// <summary>This field specifies how an eBay vault order will be fulfilled. Supported options are:&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Seller to Vault&lt;/strong&gt;: The order will be shipped by the seller to an authenticator.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vault to Vault&lt;/strong&gt;: The order will be shipped from an eBay vault to the buyer&apos;s vault.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vault to Buyer&lt;/strong&gt;: The order will be shipped from an eBay vault to the buyer&apos;s shipping address.&lt;/li&gt;&lt;/ul&gt;</summary>
+    /// <summary>This field specifies how a PSA Vault order will be fulfilled. See the &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-order-getorders.ebayvaultfulfillmenttypeenum&quot; target=&quot;_blank &quot;&gt;EbayVaultFulfillmentTypeEnum&lt;/a&gt; type for the descriptions of each of the fulfillment types.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum EbayVaultFulfillmentTypeEnum
     {

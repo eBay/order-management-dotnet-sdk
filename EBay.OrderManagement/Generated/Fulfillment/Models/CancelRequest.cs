@@ -49,7 +49,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #endif
         /// <summary>This string is the date and time that the order cancellation was requested. This timestamp is in &lt;a href=&quot;https://www.iso.org/iso-8601-date-and-time-format.html &quot; title=&quot;https://www.iso.org &quot; target=&quot;_blank&quot;&gt;ISO&amp;nbsp;8601&lt;/a&gt; format, which uses the 24-hour Universal Coordinated Time (UTC) clock. This field is returned for each cancellation request.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Format:&lt;/strong&gt; &lt;code&gt;[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss].[sss]Z&lt;/code&gt; &lt;br&gt;&lt;strong&gt;Example:&lt;/strong&gt; &lt;code&gt;2015-08-04T19:09:02.768Z&lt;/code&gt;</summary>
         public DateTimeOffset? CancelRequestedDate { get; set; }
-        /// <summary>This string vlaue is the unique identifier of the order cancellation request. This field is returned for each cancellation request.</summary>
+        /// <summary>This string value is the unique identifier of the order cancellation request. This field is returned for each cancellation request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CancelRequestId { get; set; }
