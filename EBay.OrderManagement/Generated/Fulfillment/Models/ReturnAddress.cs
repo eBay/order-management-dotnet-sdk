@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string AddressLine1 { get; set; }
 #endif
-        /// <summary>The second line of the street address. This line is not always necessarily, but is often used for apartment number or suite number, or other relevant information that can not fit on the first line.</summary>
+        /// <summary>The second line of the street address. This line is not always necessary, but is often used for apartment number or suite number, or other relevant information that can not fit on the first line.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AddressLine2 { get; set; }
@@ -63,7 +63,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string County { get; set; }
 #endif
-        /// <summary>The full name of return address owner.</summary>
+        /// <summary>The full name of the return address owner.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FullName { get; set; }

@@ -53,7 +53,7 @@ namespace EBay.OrderManagement.Generated.Logistics.Models
 #else
         public string PickupSlotStartTime { get; set; }
 #endif
-        /// <summary>The time zone of the pickup location, returned as &lt;a href=&quot;https://www.iana.org/time-zones &quot; target=&quot;_blank&quot;&gt;Time Zone Database&lt;/a&gt; ID (also known as an Olson time zone ID).</summary>
+        /// <summary>The time zone of the pickup location, returned as a &lt;a href=&quot;https://www.iana.org/time-zones &quot; target=&quot;_blank&quot;&gt;Time Zone Database&lt;/a&gt; ID (also known as an Olson time zone ID).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PickupSlotTimeZone { get; set; }

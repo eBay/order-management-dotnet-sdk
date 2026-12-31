@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains the complete details of an existing fulfillment for an order.
+    /// This type contains the complete details of an existing fulfillment for an order. An order can have multiple fulfillments; each one represents a separately created fulfillment/package.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingFulfillment : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The unique identifier of the fulfillment; for example, &lt;code&gt;9405509699937003457459&lt;/code&gt;. This eBay-generated value is created with a successful &lt;strong&gt;createShippingFulfillment&lt;/strong&gt; call.</summary>
+        /// <summary>The unique identifier of the fulfillment. This eBay-generated value is created with a successful &lt;strong&gt;createShippingFulfillment&lt;/strong&gt; or &lt;strong&gt;createAdditionalShippingFulfillment&lt;/strong&gt; call. An order can have multiple fulfillment IDs, and each fulfillment ID represents a separately created fulfillment/package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FulfillmentId { get; set; }

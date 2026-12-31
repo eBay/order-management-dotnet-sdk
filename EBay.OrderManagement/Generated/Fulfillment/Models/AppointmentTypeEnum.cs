@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
-    /// <summary>The type of appointment. &lt;code&gt;MACRO&lt;/code&gt; appointments only have a start time (not bounded with end time). &lt;code&gt;TIME_SLOT&lt;/code&gt; appointments have a period (both start time and end time). Required for tire installation.</summary>
+    /// <summary>The type of appointment. &lt;code&gt;MACRO&lt;/code&gt; appointments only have a start time (not bounded with end time). &lt;code&gt;TIME_SLOT&lt;/code&gt; appointments have a period (both start time and end time).</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum AppointmentTypeEnum
     {

@@ -61,7 +61,7 @@ namespace EBay.OrderManagement.Generated.Logistics.Models
 #else
         public string RateId { get; set; }
 #endif
-        /// <summary>The optional return address and contact details for the shipment. The return address is printed on the shipping label. If not specified, the return address defaults to the &lt;strong&gt;shipFrom&lt;/strong&gt; address returned in shipping quote. </summary>
+        /// <summary>The optional return address and contact details for the shipment. The return address is printed on the shipping label. If not specified, the return address defaults to the &lt;strong&gt;shipFrom&lt;/strong&gt; address returned in the shipping quote. </summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.OrderManagement.Generated.Logistics.Models.Contact? ReturnTo { get; set; }

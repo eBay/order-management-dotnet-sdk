@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains the specifications for the entire collection of shipping fulfillments that are associated with the order specified by a &lt;a href=&quot;/develop/api/sell/fulfillment_api#sell-fulfillment_api-shipping_fulfillment-getshippingfulfillments&quot; target=&quot;_blank&quot;&gt;getShippingFulfillments&lt;/a&gt; call. The &lt;strong&gt;fulfillments&lt;/strong&gt; container returns an array of all the fulfillments in the collection.
+    /// This type contains the details on all fulfillments associated with the specified order.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingFulfillmentPagedCollection : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This array contains one or more fulfillments required for the order that was specified in method endpoint.</summary>
+        /// <summary>This array contains one or more fulfillments associated with the order specified in the path parameter. This is the full list of fulfillments for the order, so it contains multiple fulfillment records if the seller has used &lt;strong&gt;createAdditionalShippingFulfillment&lt;/strong&gt; to create additional fulfillments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.ShippingFulfillment>? Fulfillments { get; set; }
@@ -37,9 +37,9 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.ShippingFulfillment> Fulfillments { get; set; }
 #endif
-        /// <summary>Maximum number of fulfillments returned per page.</summary>
+        /// <summary>The maximum number of fulfillments that can be returned per page of results.</summary>
         public int? Limit { get; set; }
-        /// <summary>URI of the next page of results, if one exists.</summary>
+        /// <summary>The URI of the next page of results, if one exists.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Next { get; set; }
@@ -47,9 +47,9 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string Next { get; set; }
 #endif
-        /// <summary>Number of fulfillments skipped before this page.</summary>
+        /// <summary>The number of fulfillments to skip before rendering this page.</summary>
         public int? Offset { get; set; }
-        /// <summary>URI of the previous page of results, if one exists.</summary>
+        /// <summary>The URI of the previous page of results, if one exists.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Prev { get; set; }

@@ -23,7 +23,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// Error reponse with all error details in COS/ETS format.
+    /// This type is used if one or more errors or warnings are triggered by a call to an API operation.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ErrorResponse : ApiException, IAdditionalDataHolder, IParsable

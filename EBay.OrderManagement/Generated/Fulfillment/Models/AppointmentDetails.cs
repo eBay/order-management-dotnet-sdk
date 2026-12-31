@@ -35,7 +35,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
         public DateTimeOffset? AppointmentStartTime { get; set; }
         /// <summary>The status of the appointment.</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.AppointmentStatusEnum? AppointmentStatus { get; set; }
-        /// <summary>The type of appointment. &lt;code&gt;MACRO&lt;/code&gt; appointments only have a start time (not bounded with end time). &lt;code&gt;TIME_SLOT&lt;/code&gt; appointments have a period (both start time and end time). Required for tire installation.</summary>
+        /// <summary>The type of appointment. &lt;code&gt;MACRO&lt;/code&gt; appointments only have a start time (not bounded with end time). &lt;code&gt;TIME_SLOT&lt;/code&gt; appointments have a period (both start time and end time).</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.AppointmentTypeEnum? AppointmentType { get; set; }
         /// <summary>Appointment window for &lt;code&gt;MACRO&lt;/code&gt; appointments.</summary>
         public global::EBay.OrderManagement.Generated.Fulfillment.Models.AppointmentWindowEnum? AppointmentWindow { get; set; }

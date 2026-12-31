@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type contains the details for creating a fulfillment for an order.
+    /// This type contains the details for creating a fulfillment for an order. Use this type with &lt;strong&gt;createShippingFulfillment&lt;/strong&gt; to create the initial fulfillment for a shipment/package, or to replace the originally submitted fulfillment details. To create an additional fulfillment that coexists with an existing one, use &lt;strong&gt;createAdditionalShippingFulfillment&lt;/strong&gt; instead.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingFulfillmentDetails : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This array contains a list of or more line items and the quantity that will be shipped in the same package.</summary>
+        /// <summary>This array contains a list of one or more line items and the quantity that will be shipped in the same package.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.OrderManagement.Generated.Fulfillment.Models.LineItemReference>? LineItems { get; set; }

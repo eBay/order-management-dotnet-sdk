@@ -22,7 +22,7 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// This type is used by base request of the &lt;strong&gt;acceptPaymentDispute&lt;/strong&gt; method.
+    /// This type is used by the base request of the &lt;strong&gt;acceptPaymentDispute&lt;/strong&gt; method.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AcceptPaymentDisputeRequest : IAdditionalDataHolder, IParsable

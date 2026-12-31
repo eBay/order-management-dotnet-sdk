@@ -22,14 +22,14 @@ using System;
 namespace EBay.OrderManagement.Generated.Fulfillment.Models
 {
     /// <summary>
-    /// Type defining the legacyReference container. This container is needed if the seller is issuing a refund for an individual order line item, and wishes to use an item ID and transaction ID to identify the order line item.
+    /// This type is used if the seller wants to identify an order line item using the Item ID and the legacy &apos;Transaction ID&apos; fields instead of using the &lt;strong&gt;lineitemid&lt;/strong&gt; field in an &lt;strong&gt;issueRefund&lt;/strong&gt; request.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class LegacyReference : IAdditionalDataHolder, IParsable
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The unique identifier of a listing. This value can be found in the Transaction container in the response of the getOrder call of the Trading API. Note: Both legacyItemId and legacyTransactionId are needed to identify an order line item.</summary>
+        /// <summary>The unique identifier of a listing. Both the &lt;strong&gt;legacyItemId&lt;/strong&gt; and &lt;strong&gt;legacyTransactionId&lt;/strong&gt; fields are needed to identify an order line item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LegacyItemId { get; set; }
@@ -37,7 +37,7 @@ namespace EBay.OrderManagement.Generated.Fulfillment.Models
 #else
         public string LegacyItemId { get; set; }
 #endif
-        /// <summary>The unique identifier of a sale/transaction in legacy/Trading API format. A &apos;transaction ID&apos; is created once a buyer purchases a &apos;Buy It Now&apos; item or if an auction listing ends with a winning bidder. This value can be found in the Transaction container in the response of the getOrder call of the Trading API. Note: Both legacyItemId and legacyTransactionId are needed to identify an order line item.</summary>
+        /// <summary>The unique identifier of a sale/transaction in legacy APIs. A &apos;transaction ID&apos; is created once a buyer either purchases a &apos;Buy It Now&apos; item or is committed to purchasing the item after winning an auction or having the Best Offer accepted by the seller. This value can be found in the &lt;strong&gt;TransactionID&lt;/strong&gt; field under the &lt;strong&gt;Transaction&lt;/strong&gt; container in the response of the &lt;strong&gt;GetOrders&lt;/strong&gt; call of the Trading API. Both the &lt;strong&gt;legacyItemId&lt;/strong&gt; and &lt;strong&gt;legacyTransactionId&lt;/strong&gt; fields are needed to identify an order line item.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LegacyTransactionId { get; set; }
